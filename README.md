@@ -1,13 +1,20 @@
-# OpenRec auto-test
+# OpenRec Integration Tests
 
-Cross-repository integration tests for OpenRec 0.1.0: live HTTP APIs, Chromium interactions with the Web demo and rec-console, and offline job acceptance checks from the distribution repository. Both `standalone` and `cluster` are supported. Run tests in a dedicated test environment, one mode at a time: the modes share ports, container names, and storage.
+Run the cross-repository checks used in [OpenRec v0.2.1 validation](https://github.com/open-rec/openrec/blob/v0.2.1/release/VALIDATION.md).
+The runner checks live HTTP APIs, drives the Web Demo and console with Chromium and
+runs the distribution's cluster lifecycle checks. Use a dedicated test environment and
+run one mode at a time. Standalone and cluster share ports, container names and storage.
+
+[OpenRec quick start](https://github.com/open-rec/openrec#quick-start) · [Install](#installation) · [Run tests](#common-commands) · [Troubleshooting](#reports-and-troubleshooting) · [Ask a question](https://github.com/open-rec/openrec/discussions/categories/q-a)
 
 ## Installation
 
 `smoke` and `--dry-run` require only the Python standard library (Python 3.10+). API and UI tests require pytest and Playwright in the same Python environment:
 
 ```bash
-cd /home/xsank.mz/openrec/auto-test
+# From the workspace directory containing the openrec/ checkout
+git clone https://github.com/open-rec/auto-test.git
+cd auto-test
 python3 -m venv .venv
 .venv/bin/python -m pip install -r requirements-test.txt
 .venv/bin/python -m playwright install chromium
