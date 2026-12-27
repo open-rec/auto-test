@@ -1,11 +1,19 @@
 # OpenRec Integration Tests
 
+> [!IMPORTANT]
+> **This repository is archived.** The regression suite moved to [openrec/autotest](https://github.com/open-rec/openrec/tree/master/autotest) in OpenRec v0.2.2.
+> From the distribution root, run `./autotest/run.sh standalone` or `./autotest/run.sh cluster` against an isolated deployment.
+> The commands below document the separate runner used for OpenRec v0.2.1.
+> Please open new [issues](https://github.com/open-rec/openrec/issues) and [discussions](https://github.com/open-rec/openrec/discussions) in OpenRec.
+
+## Historical usage through OpenRec v0.2.1
+
 Run the cross-repository checks used in [OpenRec v0.2.1 validation](https://github.com/open-rec/openrec/blob/v0.2.1/release/VALIDATION.md).
 The runner checks live HTTP APIs, drives the Web Demo and console with Chromium and
 runs the distribution's cluster lifecycle checks. Use a dedicated test environment and
 run one mode at a time. Standalone and cluster share ports, container names and storage.
 
-[OpenRec quick start](https://github.com/open-rec/openrec#quick-start) · [Install](#installation) · [Run tests](#common-commands) · [Troubleshooting](#reports-and-troubleshooting) · [Ask a question](https://github.com/open-rec/openrec/discussions/categories/q-a)
+[OpenRec quick start](https://github.com/open-rec/openrec/blob/v0.2.1/README.md#quick-start) · [Install](#installation) · [Run tests](#common-commands) · [Troubleshooting](#reports-and-troubleshooting) · [Ask a question](https://github.com/open-rec/openrec/discussions/categories/q-a)
 
 ## Installation
 
